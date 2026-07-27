@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Aga Khan University Hospital: World-class, patient-centered medical care in Pakistan and East Africa. Book appointments, explore services, and access health resources."/>
+    <title>Aga Khan University Hospital</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700;900&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="https://hospitals.aku.edu/SiteAssets/favicon.ico?rev=40">
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <div class="container nav-container">
+        <a href="#top" class="logo" aria-label="Back to Home">
+          <img src="https://hospitals.aku.edu/SiteAssets/akuhklogo_mini.png" alt="Aga Khan University Hospital Logo" width="48" height="48">
+          <span>Aga Khan University Hospital</span>
+        </a>
+        <nav aria-label="Main Navigation" id="main-nav">
+          <button class="nav-toggle" aria-controls="main-menu" aria-expanded="false" aria-label="Open navigation"><span></span></button>
+          <ul class="main-menu" id="main-menu">
+            <li><a href="#hospitals" tabindex="0">Hospitals</a></li>
+            <li class="has-submenu">
+              <button aria-haspopup="true" aria-expanded="false">Departments</button>
+              <ul class="submenu">
+                <li><a href="#services" tabindex="0">Medical Services</a></li>
+                <li><a href="#diagnostics" tabindex="0">Diagnostics</a></li>
+                <li><a href="#homecare" tabindex="0">Home Health Care</a></li>
+              </ul>
+            </li>
+            <li><a href="#testimonials" tabindex="0">Testimonials</a></li>
+            <li><a href="#faq" tabindex="0">FAQ</a></li>
+            <li><a href="#resources" tabindex="0">Resources</a></li>
+            <li><a href="#contacts" class="cta nav-cta" tabindex="0">Contact</a></li>
+            <li class="search-item"><button class="search-toggle" aria-label="Toggle search"><svg width="20" height="20" fill="currentColor"><circle cx="9" cy="9" r="7" stroke="currentColor" stroke-width="2" fill="none"/><line x1="14.5" y1="14.5" x2="19" y2="19" stroke="currentColor" stroke-width="2"/></svg></button></li>
+          </ul>
+        </nav>
+      </div>
+      <form action="#" class="site-search" role="search" aria-label="Site search">
+        <input type="search" placeholder="Search services, locations..." aria-label="Search" />
+        <button type="submit" aria-label="Submit search"><svg width="20" height="20" fill="currentColor"><circle cx="9" cy="9" r="7" stroke="currentColor" stroke-width="2" fill="none"/><line x1="14.5" y1="14.5" x2="19" y2="19" stroke="currentColor" stroke-width="2"/></svg></button>
+      </form>
+      <div class="resize-controls" aria-label="Text size controls">
+        <button class="resize-btn" data-size="-1" aria-label="Decrease text size">A-</button>
+        <button class="resize-btn active" data-size="0" aria-label="Default text size">A</button>
+        <button class="resize-btn" data-size="1" aria-label="Increase text size">A+</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero fadein" id="hero" aria-label="Welcome section">
+        <div class="container hero-inner">
+          <div class="hero-content">
+            <h1>World-Class Healthcare<br class="responsive-br"> Built on Compassion</h1>
+            <p class="subtitle">Clinically trusted for patients and families across Pakistan & East Africa</p>
+            <a href="#booking" class="btn primary-cta">Book Appointment</a>
+          </div>
+          <div class="hero-image">
+            <img src="https://hospitals.aku.edu/HomeCarousel/homepagebanner1.jpg" alt="AKUH healthcare professionals supporting patients" width="600" height="380" />
+          </div>
+        </div>
+        <div class="hero-gradient"></div>
+      </section>
+
+      <nav class="quicklinks fadein" aria-label="Healthcare quick links">
+        <div class="container ql-flex">
+          <a href="#hospital-pk" class="ql-card">
+            <span class="ql-title">Pakistan Locations</span>
+            <span class="ql-desc">Hospitals, clinics, diagnostics</span>
+          </a>
+          <a href="#hospital-ke" class="ql-card">
+            <span class="ql-title">East Africa Locations</span>
+            <span class="ql-desc">Nairobi & Outpatient Centres</span>
+          </a>
+          <a href="#departments" class="ql-card">
+            <span class="ql-title">Medical Departments</span>
+            <span class="ql-desc">Explore specialties by area</span>
+          </a>
+          <a href="#resources" class="ql-card">
+            <span class="ql-title">Health Resources</span>
+            <span class="ql-desc">Guides, patient education, wellness</span>
+          </a>
+        </div>
+      </nav>
+
+      <section class="booking fadein-up" id="booking" aria-label="Appointment booking">
+        <div class="container">
+          <div class="section-head">
+            <h2>Online Appointment Booking</h2>
+            <p>Skip the line &mdash; schedule a visit at your nearest AKUH location.</p>
+          </div>
+          <form class="booking-form" autocomplete="off">
+            <label for="book-location">Location</label>
+            <select id="book-location" name="location" aria-label="Choose hospital location" required>
+              <option disabled selected value="">Select a location</option>
+              <option value="Karachi">Karachi Main Campus</option>
+              <option value="Garden">Garden Hospital</option>
+              <option value="Karimabad">Karimabad Hospital</option>
+              <option value="Kharadar">Kharadar Hospital</option>
+              <option value="Hyderabad">Hyderabad Hospital</option>
+              <option value="Nairobi">Nairobi Hospital</option>
+            </select>
+            <label for="book-department">Department</label>
+            <select id="book-department" name="department" aria-label="Choose department" required>
+              <option disabled selected value="">Select department</option>
+              <option>General Medicine</option>
+              <option>Pediatrics</option>
+              <option>Diagnostics</option>
+              <option>Maternity & Child Care</option>
+              <option>Home Health</option>
+              <option>Other</option>
+            </select>
+            <label for="book-date">Date</label>
+            <input type="date" id="book-date" aria-label="Choose appointment date" required/>
+            <label for="patient-name">Patient Name</label>
+            <input type="text" id="patient-name" name="name" aria-label="Patient Name" required/>
+            <button type="submit" class="btn primary-cta">Book Now</button>
+            <span class="booking-feedback" aria-live="polite" style="display:none"></span>
+          </form>
+        </div>
+      </section>
+
+      <section class="locations fadein-up" id="hospitals" aria-labelledby="hospital-header">
+        <div class="container">
+          <div class="section-head">
+            <h2 id="hospital-header">Find Our Hospitals</h2>
+            <p>AKUH hospitals and centers are accessible across Pakistan and Nairobi for your care.</p>
+          </div>
+          <div class="locations-grid">
+            <article class="loc-card" id="hospital-pk">
+              <h3>Pakistan Locations</h3>
+              <ul>
+                <li><a href="https://hospitals.aku.edu/pakistan/karachi/pages/default.aspx" rel="noopener">Main Hospital (Karachi)</a></li>
+                <li><a href="https://hospitals.aku.edu/pakistan/Garden/Pages/default.aspx" rel="noopener">Women, Garden</a></li>
+                <li><a href="https://hospitals.aku.edu/pakistan/Karimabad/Pages/default.aspx" rel="noopener">Women, Karimabad</a></li>
+                <li><a href="https://hospitals.aku.edu/pakistan/Kharadar/Pages/default.aspx" rel="noopener">Women & Children, Kharadar</a></li>
+                <li><a href="https://hospitals.aku.edu/pakistan/Hyderabad/Pages/default.aspx" rel="noopener">Maternity & Child Care, Hyderabad</a></li>
+                <li><a href="https://hospitals.aku.edu/pakistan/medical-and-diagnostics/Pages/default.aspx" rel="noopener">Diagnostics Centres</a></li>
+                <li><a href="https://hospitals.aku.edu/pakistan/medical-and-diagnostics/home-health-care/Pages/Home-Health-Services.aspx" rel="noopener">Home Health Services</a></li>
+              </ul>
+            </article>
+            <article class="loc-card" id="hospital-ke">
+              <h3>East Africa Locations</h3>
+              <ul>
+                <li><a href="https://hospitals.aku.edu/nairobi" rel="noopener">Nairobi Main Hospital</a></li>
+                <li><a href="https://hospitals.aku.edu/nairobi/ServicesAndFacilities/Pages/OutpatientMedicalCentres.aspx" rel="noopener">Outpatient Medical Centres</a></li>
+                <li><a href="https://hospitals.aku.edu/nairobi/ServicesAndFacilities/Pages/OutpatientMedicalCentres.aspx" rel="noopener">Laboratories & Collection Centres</a></li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="departments fadein-up" id="departments" aria-label="Specialized Medical Departments">
+        <div class="container">
+          <div class="section-head">
+            <h2>Specialized Medical Departments</h2>
+            <p>Find care in every specialty: from internal medicine and pediatrics to diagnostics and surgery.</p>
+          </div>
+          <div class="dept-grid">
+            <div class="dept-card">
+              <h3>Diagnostic Services</h3>
+              <ul>
+                <li><a href="https://hospitals.aku.edu/pakistan/medical-and-diagnostics/Pages/default.aspx" rel="noopener">Imaging & Labs</a></li>
+                <li><a href="https://hospitals.aku.edu/pakistan/medical-and-diagnostics/clinical-labs/Pages/default.aspx" rel="noopener">Clinical Labs</a></li>
+              </ul>
+              <a href="#diagnostics" class="btn ghost small">Learn more</a>
+            </div>
+            <div class="dept-card">
+              <h3>Maternity & Child Care</h3>
+              <ul>
+                <li><a href="https://hospitals.aku.edu/pakistan/Garden/Pages/default.aspx" rel="noopener">Women, Garden</a></li>
+                <li><a href="https://hospitals.aku.edu/pakistan/Karimabad/Pages/default.aspx" rel="noopener">Women, Karimabad</a></li>
+                <li><a href="https://hospitals.aku.edu/pakistan/Kharadar/Pages/default.aspx" rel="noopener">Women & Children</a></li>
+                <li><a href="https://hospitals.aku.edu/pakistan/Hyderabad/Pages/default.aspx" rel="noopener">Maternity, Hyderabad</a></li>
+              </ul>
+              <a href="#services" class="btn ghost small">Learn more</a>
+            </div>
+            <div class="dept-card">
+              <h3>Home Health Services</h3>
+              <ul>
+                <li><a href="https://hospitals.aku.edu/pakistan/medical-and-diagnostics/home-health-care/Pages/Home-Health-Services.aspx" rel="noopener">In-home nursing care</a></li>
+                <li><a href="https://hospitals.aku.edu/pakistan/medical-and-diagnostics/home-health-care/Pages/Home-Health-Services.aspx" rel="noopener">Physical Therapy</a></li>
+              </ul>
+              <a href="#homecare" class="btn ghost small">Learn more</a>
+            </div>
+            <div class="dept-card">
+              <h3>Other Specialties</h3>
+              <ul>
+                <li>Internal Medicine</li>
+                <li>Cardiology</li>
+                <li>Emergency Services</li>
+                <li>Pediatrics</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="testimonials fadein-up" id="testimonials" aria-label="Patient Testimonials">
+        <div class="container">
+          <div class="section-head">
+            <h2>What Our Patients Say</h2>
+            <p>Stories of hope and healing from AKUH families.</p>
+          </div>
+          <div class="testimonial-carousel" aria-roledescription="carousel" aria-label="Patient testimonials" tabindex="0">
+            <button class="carousel-control prev" aria-label="Previous testimonial" tabindex="0">&#8592;</button>
+            <ul class="testimonial-list">
+              <li class="testimonial-item" aria-label="Testimonial 1">
+                <blockquote>
+                  "The doctors and staff showed such kindness and explained every step. I felt safe and valued."
+                </blockquote>
+                <cite>
+                  Fatima S., Karachi
+                </cite>
+              </li>
+              <li class="testimonial-item" aria-label="Testimonial 2">
+                <blockquote>
+                  "Booking my mother’s appointment online was so easy. Excellent diagnostic care."
+                </blockquote>
+                <cite>
+                  Michael O., Nairobi
+                </cite>
+              </li>
+              <li class="testimonial-item" aria-label="Testimonial 3">
+                <blockquote>
+                  "AKUH’s home nursing kept my father comfortable and supported — deeply grateful for this service."
+                </blockquote>
+                <cite>
+                  Ayesha K., Hyderabad
+                </cite>
+              </li>
+            </ul>
+            <button class="carousel-control next" aria-label="Next testimonial" tabindex="0">&#8594;</button>
+            <div class="carousel-indicators" role="group" aria-label="Testimonial indicators">
+              <button aria-label="Go to testimonial 1" aria-current="true" tabindex="0"></button>
+              <button aria-label="Go to testimonial 2" tabindex="0"></button>
+              <button aria-label="Go to testimonial 3" tabindex="0"></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="faq fadein-up" id="faq" aria-label="Frequently Asked Questions">
+        <div class="container">
+          <div class="section-head">
+            <h2>Frequently Asked Questions</h2>
+            <p>Clear answers to your most common questions.</p>
+          </div>
+          <div class="faq-list">
+            <div class="faq-item">
+              <button class="faq-question" aria-expanded="false" aria-controls="faq1">How do I book an appointment at AKUH?</button>
+              <div class="faq-answer" id="faq1" aria-hidden="true">
+                You can book online via the form above or <a href="#contacts">contact us</a> for phone and walk-in options.
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" aria-expanded="false" aria-controls="faq2">Does AKUH accept insurance?</button>
+              <div class="faq-answer" id="faq2" aria-hidden="true">
+                Yes, AKUH works with major local and international insurance providers. <a href="#pricing">See our pricing & insurance info</a>.
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" aria-expanded="false" aria-controls="faq3">Where can I find hospital locations and contacts?</button>
+              <div class="faq-answer" id="faq3" aria-hidden="true">
+                All locations are listed above with direct links and contact details. See <a href="#hospitals">Find Our Hospitals</a>.
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" aria-expanded="false" aria-controls="faq4">Is diagnostic testing available to outpatients?</button>
+              <div class="faq-answer" id="faq4" aria-hidden="true">
+                Yes, both inpatients and outpatients can access lab and imaging diagnostics at AKUH and our outreach centers.
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" aria-expanded="false" aria-controls="faq5">How do I access home health care services?</button>
+              <div class="faq-answer" id="faq5" aria-hidden="true">
+                You can request home health services <a href="https://hospitals.aku.edu/pakistan/medical-and-diagnostics/home-health-care/Pages/Home-Health-Services.aspx">here</a> or via our contact channels.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="pricing fadein-up" id="pricing" aria-label="Pricing and Insurance Information">
+        <div class="container">
+          <div class="section-head">
+            <h2>Transparent Pricing & Accepted Insurance</h2>
+            <p>We believe in no surprises &mdash; see our service costs and insurance partners:</p>
+          </div>
+          <div class="pricing-table-wrap">
+            <table class="pricing-table" aria-label="Sample Pricing Table">
+              <thead>
+                <tr>
+                  <th>Common Service</th>
+                  <th>Estimated Price (PKR)</th>
+                  <th>Accepted Insurance</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Consultation (General Physician)</td>
+                  <td>2,500</td>
+                  <td rowspan="4">EFU, Jubilee, Adamjee, Alfalah, <br> and more</td>
+                </tr>
+                <tr>
+                  <td>MRI/CT Scan</td>
+                  <td>7,500 - 18,000</td>
+                </tr>
+                <tr>
+                  <td>Basic Lab Tests</td>
+                  <td>500 - 2,000</td>
+                </tr>
+                <tr>
+                  <td>Home Health Visit</td>
+                  <td>4,500</td>
+                </tr>
+              </tbody>
+            </table>
+            <small class="disclaimer">* Actual prices depend on services rendered. Please confirm by phone or online.</small>
+          </div>
+        </div>
+      </section>
+
+      <section class="resources fadein-up" id="resources" aria-label="Health Resources and Education">
+        <div class="container">
+          <div class="section-head">
+            <h2>Patient Education & Health Resources</h2>
+            <p>Reliable guides and wellness tips for your journey.</p>
+          </div>
+          <div class="resource-grid">
+            <article class="resource-card">
+              <img src="https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=400&q=80" alt="Doctor explaining health to patient" />
+              <div>
+                <h3>Understanding Your Diagnosis</h3>
+                <p>What to expect, how to prepare, and questions to ask your care provider.</p>
+                <a href="#" class="btn small ghost">Read Guide</a>
+              </div>
+            </article>
+            <article class="resource-card">
+              <img src="https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=400&q=80" alt="Healthy food for patients" />
+              <div>
+                <h3>Nutrition & Recovery</h3>
+                <p>Our registered dietitians answer your questions about food, recovery, and wellness.</p>
+                <a href="#" class="btn small ghost">Learn More</a>
+              </div>
+            </article>
+            <article class="resource-card">
+              <img src="https://images.unsplash.com/photo-1519864600265-abb23847ef2c?auto=format&fit=crop&w=400&q=80" alt="Online health library" />
+              <div>
+                <h3>Health Library</h3>
+                <p>A curated collection of patient resources, guides, and trusted health information.</p>
+                <a href="#" class="btn small ghost">Explore Library</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact fadein-up" id="contacts" aria-label="Contact and Support">
+        <div class="container">
+          <div class="contact-flex">
+            <div>
+              <div class="section-head">
+                <h2>Contact & Patient Support</h2>
+                <p>Questions or need help? Reach out to our care teams anytime.</p>
+              </div>
+              <ul class="contact-list">
+                <li><span class="icon" aria-hidden="true">📞</span> <a href="tel:+922134866100">+92 21 3486 6100 (Karachi)</a></li>
+                <li><span class="icon" aria-hidden="true">📞</span> <a href="tel:+254203662000">+254 20 366 2000 (Nairobi)</a></li>
+                <li><span class="icon" aria-hidden="true">✉️</span> <a href="mailto:info.pk@aku.edu">info.pk@aku.edu</a></li>
+              </ul>
+              <a href="https://hospitals.aku.edu/Pages/contact-us.aspx" class="btn primary-cta">Full Contact Page</a>
+            </div>
+            <form class="contact-form" autocomplete="off" aria-label="Contact form">
+              <label for="cf-name">Your Name</label>
+              <input type="text" name="name" id="cf-name" aria-label="Name" required>
+              <label for="cf-email">Email</label>
+              <input type="email" name="email" id="cf-email" aria-label="Email" required>
+              <label for="cf-message">How can we help?</label>
+              <textarea name="message" id="cf-message" rows="3" aria-label="Message" required></textarea>
+              <button type="submit" class="btn secondary-cta">Send Message</button>
+              <span class="contact-feedback" aria-live="polite" style="display:none"></span>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-flex">
+        <div class="footer-brand">
+          <img src="https://hospitals.aku.edu/SiteAssets/akuhklogo_mini.png" alt="Aga Khan University Hospital Logo" width="36" height="36">
+          <span>Aga Khan University Hospital</span>
+        </div>
+        <nav aria-label="Footer navigation">
+          <ul>
+            <li><a href="https://hospitals.aku.edu/Pages/copyright.aspx">Copyright</a></li>
+            <li><a href="https://hospitals.aku.edu/Pages/terms-of-use.aspx">Terms of Use</a></li>
+            <li><a href="https://mail.aku.edu/owa/auth/logon.aspx?replaceCurrent=1&url=https%3a%2f%2fmail.aku.edu%2fowa">Webmail</a></li>
+            <li><a href="https://www.aku.edu/">Aga Khan University</a></li>
+          </ul>
+        </nav>
+        <div class="footer-meta">&copy; 2024 Aga Khan University Hospital</div>
+      </div>
+    </footer>
+    <div id="chatbot-widget" data-endpoint="https://overstay-choosy-succulent.ngrok-free.dev/webhook/chat" data-companyid="agha-khan-repo" aria-label="Chat support widget">
+      <button id="chatbot-toggle" aria-label="Open chat support">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="16" fill="currentColor"/><path d="M10 13.5C10 11.0147 12.2386 9 15 9C17.7614 9 20 11.0147 20 13.5C20 15.9853 17.7614 18 15 18C13.6757 18 12.5058 17.5308 11.6751 16.8042M21 21H9" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <div id="chatbot-panel" aria-hidden="true">
+        <div class="chatbot-header">
+          <span>Ask AKUH</span>
+          <button id="chatbot-close" aria-label="Close chat">&times;</button>
+        </div>
+        <div class="chatbot-messages" aria-live="polite">
+          <div class="chatbot-message bot">Hi! Ask me anything about our services 👋</div>
+        </div>
+        <form id="chatbot-form" autocomplete="off">
+          <input type="text" id="chatbot-input" placeholder="Type your question..." aria-label="Message" required />
+          <button type="submit" aria-label="Send"><svg width="18" height="18"><path d="M2 16L16 9L2 2V7L12 9L2 11V16Z" fill="currentColor"/></svg></button>
+        </form>
+        <a href="http://localhost:5678/webhook/chat" class="chatbot-support-link">Chatbot Webhook</a>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
